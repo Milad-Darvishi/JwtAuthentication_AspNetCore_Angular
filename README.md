@@ -3,7 +3,7 @@ Jwt Authentication without ASP.NET Core Identity 9x
 
 
 
-![jwtauth](/src/ASPNETCore2JwtAuthentication.WebApp/wwwroot/images/jwtauth.png)
+![jwtauth](/src/ASPNETCore2JwtAuthentication.WebApp/wwwroot/images/jwt.png)
 
 A Jwt based authentication sample for ASP.NET Core 9x without using the Identity system. It includes:
 
