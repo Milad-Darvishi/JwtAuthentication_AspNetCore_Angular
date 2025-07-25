@@ -34,22 +34,22 @@
         </WarningsNotAsErrors>
     </PropertyGroup>
     <ItemGroup>
-        <Using Include="System.Globalization"/>
-        <Using Include="System.Text.Json"/>
-        <Using Include="System.FormattableString" Static="True"/>
-        <Using Include="System.Console" Static="True"/>
-        <Using Include="System.Security.Cryptography"/>
-        <Using Include="System.Diagnostics.CodeAnalysis"/>
-        <Using Include="System.Text.Json.Serialization"/>
-        <Using Include="System.Linq.Expressions"/>
-        <Using Include="System.Reflection"/>
-        <Using Include="System.ComponentModel.DataAnnotations"/>
-        <Using Include="System.Diagnostics"/>
-        <Using Include="System.ComponentModel.DataAnnotations.Schema"/>
-        <Using Include="System.Net"/>
-        <Using Include="System.Net.Http.Headers"/>
-        <Using Include="System.Net.Http.Json"/>
-        <Using Include="System.Text.Json"/>
+        <Using Include="System.Globalization" />
+        <Using Include="System.Text.Json" />
+        <Using Include="System.FormattableString" Static="True" />
+        <Using Include="System.Console" Static="True" />
+        <Using Include="System.Security.Cryptography" />
+        <Using Include="System.Diagnostics.CodeAnalysis" />
+        <Using Include="System.Text.Json.Serialization" />
+        <Using Include="System.Linq.Expressions" />
+        <Using Include="System.Reflection" />
+        <Using Include="System.ComponentModel.DataAnnotations" />
+        <Using Include="System.Diagnostics" />
+        <Using Include="System.ComponentModel.DataAnnotations.Schema" />
+        <Using Include="System.Net" />
+        <Using Include="System.Net.Http.Headers" />
+        <Using Include="System.Net.Http.Json" />
+        <Using Include="System.Text.Json" />
     </ItemGroup>
     <ItemGroup Condition="'$(Configuration)' == 'Debug'">
         <PackageReference Include="Meziantou.Analyzer">
@@ -90,7 +90,7 @@
         </PackageReference>
     </ItemGroup>
     <ItemGroup>
-        <AdditionalFiles Include="$(MSBuildThisFileDirectory)BannedSymbols.txt" Link="Properties/BannedSymbols.txt"/>
-        <Compile Include="$(MSBuildThisFileDirectory)/common/AssemblyInfo.cs" Link="Properties/AssemblyInfo.common.cs"/>
+        <AdditionalFiles Include="$(MSBuildThisFileDirectory)BannedSymbols.txt" Link="Properties/BannedSymbols.txt" />
+        <Compile Include="$(MSBuildThisFileDirectory)/common/AssemblyInfo.cs" Link="Properties/AssemblyInfo.common.cs" />
     </ItemGroup>
 </Project>
