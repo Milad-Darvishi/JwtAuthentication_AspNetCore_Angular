@@ -14,9 +14,12 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="fluentassertions" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" VersionOverride="9.0.8" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" />
+  <PackageReference Include="Microsoft.Web.LibraryManager.Build" VersionOverride="3.0.71" />
     <PackageReference Include="MSTest.TestAdapter" />
     <PackageReference Include="MSTest.TestFramework" />
+  <PackageReference Include="Swashbuckle.AspNetCore" VersionOverride="9.0.4" />
   </ItemGroup>
 </Project>
